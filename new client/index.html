@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellent Coaching | A Decade of Excellence</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <h2 class="loader-text">EXCELLENT<span>COACHING</span></h2>
+        </div>
+    </div>
+
+    <header>
+    <a href="index.html" class="logo-container">
+        <img src="logocenter.jpg" alt="Logo" class="logo-img">
+        <div class="logo-text">EXCELLENT COACHING</div>
+    </a>
+
+    <div class="menu-toggle" id="mobile-menu">
+        <span></span><span></span><span></span>
+    </div>
+
+    <nav>
+        <ul id="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/courses.html">Courses</a></li>
+            <li><a href="pages/faculty.html">Faculty</a></li>
+            <li><a href="pages/stories.html">Success Stories</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><a href="pages/admission.html" class="add-foam">Add Form</a></li>
+        </ul>
+    </nav>
+</header>
+
+        <section id="home" class="hero">
+        <h1>Decade of Educational Mastery</h1>
+        <p>Now digital. Access premium coaching for Commerce, Mathematics, and Languages from the comfort of your home.</p>
+        <a href="courses.html" class="btn">Explore Subjects</a>
+    </section>
+    <section id="stats" style="padding: 40px 10%; background: var(--card-bg); display: flex; justify-content: space-around; text-align: center; flex-wrap: wrap; gap: 20px;">
+        <div>
+            <h2 class="counter" data-target="10">0</h2>
+            <p style="color: var(--accent);">Years Excellence</p>
+        </div>
+        <div>
+            <h2 class="counter" data-target="500">0</h2>
+            <p style="color: var(--accent);">Happy Students</p>
+        </div>
+        <div>
+            <h2 class="counter" data-target="98">0</h2>
+            <p style="color: var(--accent);">Success Rate %</p>
+        </div>
+    </section>
+
+    <section id="courses">
+        <h2 class="section-title">Our Course Streams</h2>
+        <div class="course-filters">
+            <button class="filter-btn active" onclick="filterSelection('all')">Show All</button>
+            <button class="filter-btn" onclick="filterSelection('commerce')">Commerce</button>
+            <button class="filter-btn" onclick="filterSelection('math')">Mathematics</button>
+            <button class="filter-btn" onclick="filterSelection('lang')">Languages</button>
+        </div>
+
+        <div class="course-grid" id="courseGrid">
+            <div class="course-card filter-item commerce">
+                <h3>Commerce Pro</h3>
+                <ul>
+                    <li>• Accountancy</li>
+                    <li>• Business Studies</li>
+                    <li>• Economics</li>
+                </ul>
+                <a href="syllabus-commerce.docx" class="download-link">Download Syllabus (Word)</a>
+            </div>
+
+            <div class="course-card filter-item math">
+                <h3>Advanced Math</h3>
+                <ul>
+                    <li>• Calculus & Geometry</li>
+                    <li>• Statistics</li>
+                    <li>• Trigonometry</li>
+                </ul>
+                <a href="syllabus-math.docx" class="download-link">Download Syllabus (Word)</a>
+            </div>
+
+            <div class="course-card filter-item lang">
+                <h3>Language Arts</h3>
+                <ul>
+                    <li>• English Literature</li>
+                    <li>• Communication Skills</li>
+                    <li>• Regional Languages</li>
+                </ul>
+                <a href="syllabus-lang.docx" class="download-link">Download Syllabus (Word)</a>
+            </div>
+        </div>
+        <a href="price-list.docx" class="price-download">⬇ Download Complete Price List (Word)</a>
+    </section>
+
+    <section id="faculty" style="background: #111;">
+        <h2 class="section-title">Expert Faculty</h2>
+        <div class="faculty-grid">
+            <div class="faculty-card">
+                <h4>Prof. A. Ahmed</h4>
+                <p>15+ Yrs Exp (Commerce)</p>
+            </div>
+            <div class="faculty-card">
+                <h4>Dr. S. Khan</h4>
+                <p>PhD in Mathematics</p>
+            </div>
+            <div class="faculty-card">
+                <h4>Ms. J. Doe</h4>
+                <p>Linguistics Expert</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="stories">
+        <h2 class="section-title">Success Stories</h2>
+        <div class="faculty-card" style="max-width: 600px; margin: 0 auto; border-left: 4px solid var(--accent);">
+            <p>"Excellent Coaching helped me score 98% in my finals. Their modern approach is exactly what students need today!"</p>
+            <br>
+            <strong>- Sarah Malik, 2025 Topper</strong>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div>
+                <h3>Excellent Coaching</h3>
+                <p>Empowering students for over 10 years with quality education and expert mentorship.</p>
+            </div>
+            <div>
+                <h3>Contact Us</h3>
+                <p>123 Education Lane, Phase 2, Karachi</p>
+                <p>Phone: +92 300 1234567</p>
+                <a href="mailto:info@excellentcoaching.com">info@excellentcoaching.com</a>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 50px; color: var(--text-dim); font-size: 0.8rem;">
+            © 2026 Excellent Coaching. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

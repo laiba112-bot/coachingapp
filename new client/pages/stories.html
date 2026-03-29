@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success Stories | Excellent Coaching</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+        body { background: #080808; color: white; padding: 100px 5%; text-align: center; }
+        .title { color: #ffcc00; font-size: 2.5rem; margin-bottom: 50px; text-transform: uppercase; letter-spacing: 2px; }
+        
+        .story-container { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px; }
+        
+        .story-card { 
+            background: #111; padding: 50px; border-radius: 30px; 
+            border: 1px solid rgba(255,204,0,0.1); position: relative;
+            transition: 0.5s; cursor: default;
+            animation: zoomIn 0.8s ease;
+        }
+        
+        .story-card:hover { border-color: #ffcc00; transform: scale(1.02); }
+        
+        .quote-icon { font-size: 5rem; color: #ffcc00; opacity: 0.1; position: absolute; top: 10px; left: 30px; font-family: serif; }
+        
+        .story-text { font-size: 1.2rem; line-height: 1.8; margin-bottom: 25px; color: #e0e0e0; }
+        .student-name { color: #ffcc00; font-weight: 700; font-size: 1.3rem; margin-bottom: 5px; }
+        .achievement { color: #888; font-size: 0.9rem; font-weight: 600; letter-spacing: 1px; }
+
+        @keyframes zoomIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+        
+        .btn-home { display: inline-block; margin-top: 50px; color: #ffcc00; text-decoration: none; font-weight: 600; transition: 0.3s; }
+        .btn-home:hover { letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+    <h1 class="title">Hall of Fame</h1>
+    <div class="story-container">
+        <div class="story-card">
+            <div class="quote-icon">“</div>
+            <p class="story-text">"Excellent Coaching transformed my perspective on Accounting. The conceptual clarity I gained here helped me top my intermediate exams with 98% marks!"</p>
+            <p class="student-name">Sarah Malik</p>
+            <p class="achievement">Batch 2025 | Pre-Commerce</p>
+        </div>
+
+        <div class="story-card" style="animation-delay: 0.2s;">
+            <div class="quote-icon">“</div>
+            <p class="story-text">"The math faculty is incredible. Complex calculus problems were explained so simply that I never felt burdened. Best decision for my career."</p>
+            <p class="student-name">Ali Raza</p>
+            <p class="achievement">Batch 2024 | Applied Math</p>
+        </div>
+    </div>
+    <a href="index.html" class="btn-home">← BACK TO HOMEPAGE</a>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Admission | Excellent Coaching</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="pages.css">
+    <!-- <style>
+        :root {
+            --bg: #0a0a0a;
+            --accent: #ffcc00;
+            --card: #161616;
+            --input-bg: #000000;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        body {
+            background-color: var(--bg);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 5%;
+        }
+
+        
+        .admission-container {
+            background: var(--card);
+            padding: 40px;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 600px;
+            border: 1px solid rgba(255, 204, 0, 0.1);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            animation: formAppear 0.8s ease-out;
+        }
+
+        .header { text-align: center; margin-bottom: 30px; }
+        .header h1 { color: var(--accent); font-size: 1.8rem; margin-bottom: 5px; }
+        .header p { color: #b3b3b3; font-size: 0.9rem; }
+
+        
+        .form-group { margin-bottom: 20px; position: relative; }
+        label { display: block; margin-bottom: 8px; font-size: 0.85rem; color: var(--accent); font-weight: 600; }
+        
+        input, select, textarea {
+            width: 100%;
+            padding: 12px 15px;
+            background: var(--input-bg);
+            border: 1px solid #333;
+            border-radius: 8px;
+            color: white;
+            font-size: 0.95rem;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 10px rgba(255, 204, 0, 0.2);
+        }
+
+        .row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+        
+        .submit-btn {
+            background: var(--accent);
+            color: #000;
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 204, 0, 0.4);
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #b3b3b3;
+            text-decoration: none;
+            font-size: 0.85rem;
+        }
+        .back-link:hover { color: var(--accent); }
+
+        
+        #success-msg {
+            display: none;
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 255, 100, 0.1);
+            color: #00ff64;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 1px solid #00ff64;
+        }
+
+        
+        @keyframes formAppear {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        
+        @media (max-width: 500px) {
+            .row { grid-template-columns: 1fr; }
+            .admission-container { padding: 25px; }
+        }
+    </style> -->
+</head>
+<body>
+
+    <div class="admission-container">
+        <div class="header">
+            <h1>Start Your Journey</h1>
+            <p>Fill the form below to secure your seat</p>
+        </div>
+
+        <form id="admissionForm">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="email@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="+92 3XX XXXXXXX" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Select Course</label>
+                <select id="course" required>
+                    <option value="" disabled selected>Choose your stream</option>
+                    <option value="commerce">Commerce Pro</option>
+                    <option value="math">Advanced Mathematics</option>
+                    <option value="languages">Language Arts</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Message / Previous Result</label>
+                <textarea id="message" rows="3" placeholder="Tell us about your academic background..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Admission</button>
+        </form>
+
+        <div id="success-msg">
+            🎉 Application Submitted! We will contact you soon.
+        </div>
+
+        <a href="index.html" class="back-link">← Back to Homepage</a>
+    </div>
+
+    <script>
+        document.getElementById('admissionForm').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            
+            
+            const btn = document.querySelector('.submit-btn');
+            const success = document.getElementById('success-msg');
+            const form = document.getElementById('admissionForm');
+
+            btn.innerText = "Processing...";
+            btn.style.opacity = "0.7";
+
+            setTimeout(() => {
+                form.style.display = "none"; 
+                success.style.display = "block"; 
+                
+                
+                console.log("Admission Data:", {
+                    name: document.getElementById('name').value,
+                    email: document.getElementById('email').value,
+                    course: document.getElementById('course').value
+                });
+            }, 1500);
+        });
+    </script>
+
+</body>
+</html>
